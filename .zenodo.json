@@ -1,0 +1,13 @@
+{
+  "upload_type": "dataset",
+  "title": "Supplementary material: Grading the Evidence for Epigenetic and Transcriptional Regulation of Immune Checkpoint Genes in Cancer",
+  "description": "Supplementary material for a narrative critical review by Alcides Chaux, prepared for submission to Gene Regulation and Signaling (GRS). Search equations, evidence table, register of verified values, references and figures.",
+  "creators": [
+    {
+      "name": "Chaux, Alcides",
+      "affiliation": "ChauxLab Institute"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

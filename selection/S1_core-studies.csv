@@ -1,0 +1,92 @@
+record_id,selection_level,doi,pmid,year,title,status,evidence_table_id,reason_not_analyzed
+5,core,10.1038/s41590-022-01152-y,35301508,2022,Type I interferon transcriptional network regulates expression of coinhibitory receptors in human T cells.,analyzed,E-039,
+35,core,10.1038/s41586-018-0206-z,29899446,2018,Induction and transcriptional regulation of the co-inhibitory gene module in T cells.,analyzed,E-040,
+41,core,10.1016/j.ebiom.2019.04.045,31056473,2019,Pan-cancer genomic analysis links 3'UTR DNA methylation with increased gene expression in T cells.,analyzed,E-037,
+43,core,10.1136/jitc-2024-010077,39384195,2024,HDAC inhibitor SAHA enhances antitumor immunity via the HDAC1/JAK1/FGL1 axis in lung adenocarcinoma.,analyzed,E-043,
+45,core,10.1097/cji.0000000000000429,35862127,2022,"CTLA4 , PD-1 , PD-L1 , PD-L2 , TIM-3 , TIGIT , and LAG3 DNA Methylation Is Associated With BAP1 -Aberrancy, Transcriptional Activity, and Overall Survival in Uveal Melanoma.",not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+93,core,10.1136/jitc-2022-004875,35768165,2022,Genome-scale CRISPR-Cas9 screen reveals novel regulators of B7-H3 in tumor cells.,analyzed,E-050,
+97,core,10.1038/s41467-023-36881-7,36869048,2023,mTORC1 upregulates B7-H3/CD276 to inhibit antitumor T cells and drive tumor immune evasion.,analyzed,E-046,
+100,core,10.3892/or.2023.8556,37114557,2023,Targeting B7‑H3 through EZH2 inhibition in MYC‑positive Group 3 medulloblastoma.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+111,core,10.1038/s41418-025-01446-2,39875519,2025,YAP/TEAD4/SP1-induced VISTA expression as a tumor cell-intrinsic mechanism of immunosuppression in colorectal cancer.,analyzed,E-051,
+118,core,10.1016/j.isci.2025.112218,40230524,2025,Unveiling transcriptional mechanisms of B7-H3 in breast cancer stem cells through proteomic approaches.,analyzed,E-020,
+124,core,10.3389/fimmu.2026.1719299,41836439,2026,DOT1L promotes immune evasion in lung adenocarcinoma through H3K79me2-mediated epigenetic activation of immune checkpoints.,analyzed,E-021,
+125,core,10.1126/scitranslmed.adf6732,37967200,2023,Targeting DNA methylation and B7-H3 in RB1-deficient and neuroendocrine prostate cancer.,analyzed,E-055,
+154,core,10.1093/neuonc/nox054,28531337,2017,Correlation of immune phenotype with IDH mutation in diffuse glioma.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+155,core,10.18632/oncotarget.17354,28487502,2017,PDCD1 (PD-1) promoter methylation predicts outcome in head and neck squamous cell carcinoma patients.,analyzed,E-012,
+156,core,10.1002/2211-5463.12568,31090214,2019,Specific zinc finger-induced methylation of PD-L1 promoter inhibits its expression.,analyzed,E-022,
+159,core,10.1038/s12276-020-00493-8,32879421,2020,Genome-wide identification of differentially methylated promoters and enhancers associated with response to anti-PD-1 therapy in non-small cell lung cancer.,not extracted or excluded,,Out of scope: does not analyze checkpoint genes
+164,core,10.1080/07357907.2022.2028805,35020560,2022,CD274 (PD-L1) Methylation is an Independent Predictor for Bladder Cancer Patients' Survival.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+203,core,10.1186/s13046-025-03310-0,39966970,2025,DNA methylation status classifies pleural mesothelioma cells according to their immune profile: implication for precision epigenetic therapy.,analyzed,E-018,
+206,core,10.1080/2162402x.2023.2267744,37868689,2023,PD-L1 (CD274) promoter hypomethylation predicts immunotherapy response in metastatic urothelial carcinoma.,analyzed,E-035,
+215,core,10.3390/cancers12020462,32079180,2020,Decitabine Augments Chemotherapy-Induced PD-L1 Upregulation for PD-L1 Blockade in Colorectal Cancer.,analyzed,E-023,
+230,core,10.1002/advs.202308045,38520088,2024,EZH2 Inhibition Enhances PD-L1 Protein Stability Through USP22-Mediated Deubiquitination in Colorectal Cancer.,analyzed,E-024,
+302,core,10.1038/s41588-021-00778-2,33649593,2021,Characterizing the molecular regulation of inhibitory immune checkpoints with multimodal single-cell screens.,analyzed,E-027,
+335,core,10.1093/jnci/djw283,28131992,2017,The MLL1-H3K4me3 Axis-Mediated PD-L1 Expression and Pancreatic Cancer Immune Evasion.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+337,core,10.1016/j.isci.2018.05.021,30240750,2018,Marked Global DNA Hypomethylation Is Associated with Constitutive PD-L1 Expression in Melanoma.,analyzed,E-019,
+341,core,10.1016/j.celrep.2019.10.093,31825827,2019,A Tumor-Specific Super-Enhancer Drives Immune Evasion by Guiding Synchronous Expression of PD-L1 and PD-L2.,analyzed,E-004,
+356,core,10.1016/j.cell.2024.01.008,38301646,2024,SMARCAL1 is a dual regulator of innate immune signaling and PD-L1 expression that promotes tumor immune evasion.,analyzed,E-056,
+365,core,10.1007/s12672-024-01574-0,39565431,2024,Systematic regulation of immune checkpoint molecules by redox regulators CNC-bZIP transcription factors.,analyzed,E-025,
+379,core,10.1016/j.gene.2025.149503,40228759,2025,The PD-L1 Promoter Methylation Predicts Gene And Protein Expression Levels in Urothelial Carcinoma.,analyzed,E-059,
+385,core,10.1073/pnas.2104758118,34285077,2021,Dynamic chromatin regulatory landscape of human CAR T cell exhaustion.,analyzed,E-041,
+386,core,10.1111/cas.13744,30027617,2018,Genetic and clinical characterization of B7-H3 (CD276) expression and epigenetic regulation in diffuse brain glioma.,analyzed,E-038,
+394,core,10.1016/j.celrep.2016.08.032,27626654,2016,BET Bromodomain Inhibition Promotes Anti-tumor Immunity by Suppressing PD-L1 Expression.,analyzed,E-054,
+398,core,10.1016/j.celrep.2017.04.031,28494868,2017,Interferon Receptor Signaling Pathways Regulating PD-L1 and PD-L2 Expression.,analyzed,E-028,
+408,core,10.1038/s43018-023-00522-1,36894639,2023,Disrupting the phase separation of KAT8-IRF1 diminishes PD-L1 expression and promotes antitumor immunity.,analyzed,E-029,
+454,core,10.1186/s13058-026-02289-6,42021341,2026,The absence of B7-H4 inhibits PD-L1 expression by driving a methylation of PD-L1 promoter in breast cancer cells.,analyzed,E-048,
+458,core,10.1038/s41388-026-04008-z,42864387,2026,TNFα-driven epigenetic upregulation of TIGIT creates a targetable vulnerability in tumors.,not extracted or excluded,,"Excluded: TNF-α/TIGIT epigenetic study, not verified; does not enter the analysis"
+461,core,10.7150/ijbs.131184,42524384,2026,Butyrate enhances tumor immune evasion by increasing PD-L1 abundance.,analyzed,E-049,
+467,core,10.1126/science.aac9935,26966191,2016,MYC regulates the antitumor immune response through CD47 and PD-L1.,not extracted or excluded,,"Excluded: MYC to CD47/PD-L1 study (Casey 2016), with a published erratum; only extracted and verified studies enter the analysis"
+479,core,10.1038/s41467-022-28479-2,35165282,2022,EBV miRNAs BART11 and BART17-3p promote immune escape through the enhancer-mediated transcription of PD-L1.,analyzed,E-026,
+498,core,10.1186/s12943-024-02201-w,39736629,2024,The miR-23a/27a/24 - 2 cluster drives immune evasion and resistance to PD-1/PD-L1 blockade in non-small cell lung cancer.,analyzed,E-030,
+519,core,10.1016/j.canlet.2023.216153,37023939,2023,The diverse pancreatic tumor cell-intrinsic response to IFNγ is determined by epigenetic heterogeneity.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+524,core,10.3389/fimmu.2025.1711451,41409271,2025,Epigenetic activation of CD274/PD-L1 by the MSL complex expands its role beyond dosage compensation.,analyzed,E-031,
+578,core,10.18632/oncotarget.13161,27835597,2016,PD-L1 promoter methylation is a prognostic biomarker for biochemical recurrence-free survival in prostate cancer patients following radical prostatectomy.,analyzed,E-036,
+597,core,10.3390/cancers15061909,36980795,2023,Examination of the Functional Relationship between PD-L1 DNA Methylation and mRNA Expression in Non-Small-Cell Lung Cancer.,analyzed,E-032,
+612,core,10.3390/cancers13092207,34064441,2021,TET2 Inhibits PD-L1 Gene Expression in Breast Cancer Cells through Histone Deacetylation.,analyzed,E-044,
+618,core,10.1038/s41419-023-05878-x,37330579,2023,Epigenetically modified AP-2α by DNA methyltransferase facilitates glioma immune evasion by upregulating PD-L1 expression.,analyzed,E-033,
+G0,core,10.1016/j.cellimm.2023.104773,37857190,2023,ATM-AMPKα mediated LAG-3 expression suppresses T cell function in prostate cancer.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+G26,core,10.1016/j.ebiom.2020.102962,32861198,2020,"Molecular, clinicopathological, and immune correlates of LAG3 promoter DNA methylation in melanoma.",analyzed,E-013,
+G53,core,10.1136/jitc-2020-000552,32234847,2020,"LAG3 (LAG-3, CD223) DNA methylation correlates with LAG3 expression by tumor and immune cells, immune cell infiltration, and overall survival in clear cell renal cell carcinoma.",analyzed,E-014,
+G84,core,10.1186/s13148-023-01525-6,37415208,2023,CTLA4 DNA methylation is associated with CTLA-4 expression and predicts response to immunotherapy in head and neck squamous cell carcinoma.,analyzed,E-015,
+G99,core,10.1007/s00262-020-02777-4,33196890,2021,CTLA4 promoter methylation predicts response and progression-free survival in stage IV melanoma treated with anti-CTLA-4 immunotherapy (ipilimumab).,analyzed,E-016,
+G101,core,10.1172/jci.insight.96793,29997292,2018,CTLA4 methylation predicts response to anti-PD-1 and anti-CTLA-4 immunotherapy in melanoma patients.,analyzed,E-061,
+G92,core,10.2217/imt-2020-0037,32684057,2020,"PD-1, CTLA4, PD-L1 and PD-L2 DNA methylation in papillary thyroid carcinoma.",not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+G93,core,10.1016/j.bbrc.2022.06.011,35843097,2022,ZFP64 transcriptionally activates PD-1 and CTLA-4 and plays an oncogenic role in esophageal cancer.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+G76,core,10.3389/fmed.2023.1160368,37601778,2023,Functional analysis of CTLA4 promoter variant and its possible implication in colorectal cancer immunotherapy.,analyzed,E-034,
+G152,core,10.1186/s12935-020-01380-y,32699524,2020,SUV39H1-DNMT3A-mediated epigenetic regulation of Tim-3 and galectin-9 in the cervical cancer.,analyzed,E-045,
+G162,core,10.1007/s00262-021-03064-6,34608548,2022,Immune checkpoint CD155 promoter methylation profiling reveals cancer-associated behaviors within breast neoplasia.,not extracted or excluded,,Out of scope: CD155 in breast cancer
+G273,core,10.1038/s41590-024-01961-3,39289557,2024,Epigenetic tuning of PD-1 expression improves exhausted T cell function and viral control.,analyzed,E-057,
+G291,core,10.1080/2162402x.2016.1221555,27853645,2016,Promoter methylation of the immune checkpoint receptor PD-1 (PDCD1) is an independent prognostic biomarker for biochemical recurrence-free survival in prostate cancer patients following radical prostatectomy.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+G296,core,10.1016/j.ebiom.2018.01.016,29396294,2018,PD-1 (PDCD1) Promoter Methylation Is a Prognostic Factor in Patients With Diffuse Lower-Grade Gliomas Harboring Isocitrate Dehydrogenase (IDH) Mutations.,analyzed,E-017,
+G284,core,10.1038/s41379-019-0261-5,30976104,2019,PD-1 (PDCD1) promoter methylation in Merkel cell carcinoma: prognostic relevance and relationship with clinico-pathological parameters.,analyzed,E-060,
+G274,core,10.1038/s41467-024-51496-2,39187481,2024,Type I interferon signaling induces melanoma cell-intrinsic PD-1 and its inhibition antagonizes immune checkpoint blockade.,analyzed,E-042,
+G303,core,10.1038/ncomms7072,25614966,2015,An IL-27/NFIL3 signalling axis drives Tim-3 and IL-10 expression and T-cell dysfunction.,analyzed,E-047,
+G355,core,10.1158/0008-5472.can-08-4517,19584290,2009,MicroRNA miR-29 modulates expression of immunoinhibitory molecule B7-H3: potential implications for immune based therapy of human solid tumors.,analyzed,E-058,
+G447,core,10.1038/bjc.2014.113,24577056,2014,Identifying microRNAs regulating B7-H3 in breast cancer: the clinical impact of microRNA-29c.,analyzed,E-053,
+G369,core,10.1016/j.biocel.2019.01.011,30664982,2019,B7-H3 is regulated by BRD4 and promotes TLR4 expression in pancreatic ductal adenocarcinoma.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+G445,core,10.1016/j.celrep.2019.12.036,31940493,2020,FOXD3 Regulates VISTA Expression in Melanoma.,analyzed,E-052,
+G07-01,core,10.1186/s13148-022-01270-2,35410311,2022,"DNA methylation regulates TIGIT expression within the melanoma microenvironment, is prognostic for overall survival, and predicts progression-free survival in patients treated with anti-PD-1 immunotherapy.",analyzed,E-001,
+G07-02,context,10.3233/CBM-210159,34511485,2022,Bioinformatics-guided analysis uncovers TIGIT as an epigenetically regulated immunomodulator affecting immunotherapeutic sensitivity of gastric cancer.,analyzed,E-007,
+G07-03,core,10.1186/s13148-018-0539-3,30081950,2018,"DNA methylation and repressive histones in the promoters of PD-1, CTLA-4, TIM-3, LAG-3, TIGIT, PD-L1, and galectin-9 genes in human colorectal cancer.",analyzed,E-005,
+G07-04,core,10.1186/s13148-018-0512-1,29983831,2018,"DNA methylation and repressive H3K9 and H3K27 trimethylation in the promoter regions of PD-1, CTLA-4, TIM-3, LAG-3, TIGIT, and PD-L1 genes in human primary breast cancer.",analyzed,E-006,
+G07-05,core,10.1080/2162402X.2018.1542918,30713804,2019,DNA methylation of immune checkpoints in the peripheral blood of breast and colorectal cancer patients.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+G08-06,core,10.1038/s41389-023-00500-3,37985752,2023,Identifying a locus in super-enhancer and its resident NFE2L1/MAFG as transcriptional factors that drive PD-L1 expression and immune evasion.,analyzed,E-008,
+G08-07,core,10.20892/j.issn.2095-3941.2021.0137,34623791,2021,Super-enhancer receives signals from the extracellular matrix to induce PD-L1-mediated immune evasion via integrin/BRAF/TAK1/ERK/ETV4 signaling.,analyzed,E-009,
+G08-08,core,10.1016/j.bbadis.2023.167015,38182069,2024,The pleiotropic enhancer enh9 promotes cell proliferation and migration in non-small cell lung cancer via ERMP1 and PD-L1.,not extracted or excluded,,Excluded: enhancers already covered by the evidence table
+G08-09,core,10.1038/s41598-020-65915-z,32493985,2020,GATA2 Regulates Constitutive PD-L1 and PD-L2 Expression in Brain Tumors.,analyzed,E-010,
+G08-10,core,10.1038/s41388-025-03417-w,40259025,2025,Therapeutic targeting of the p300/CBP bromodomain enhances the efficacy of immune checkpoint blockade therapy.,analyzed,E-062,
+G08-11,core,10.1016/j.bbadis.2018.10.027,30385408,2019,MLL3 enhances the transcription of PD-L1 and regulates anti-tumor immunity.,not extracted or excluded,,Not extracted: topic covered by other studies in the evidence table; no separate entry
+G08-12,core,10.1186/s40425-019-0784-9,31727135,2019,EZH2 negatively regulates PD-L1 expression in hepatocellular carcinoma.,analyzed,E-011,
+G08-13,core,10.1038/s41698-022-00323-2,36323882,2022,Integrative molecular analyses define correlates of high B7-H3 expression in metastatic castrate-resistant prostate cancer.,analyzed,E-002,
+G08-14,context,10.1016/j.imbio.2023.152708,37523793,2023,PD1 is transcriptionally regulated by LEF1 in mature T cells.,analyzed,E-003,
+404,core,10.1073/pnas.2423490122,40208940,2025,ID3 enhances PD-L1 expression by restructuring MYC to promote colorectal cancer immune evasion.,analyzed,E-063,
+353,core,10.1016/j.heliyon.2023.e18130,37496925,2023,Role of β-catenin in PD-L1 expression of nasopharyngeal carcinoma.,analyzed,E-064,
+528,core,10.1002/kjm2.70325,43100138,2026,SOX2 Transcriptionally Activates the lncRNA ZMIZ1-AS1 to Affect PD-L1 Expression and Regulate Immune Evasion in Glioblastoma.,analyzed,E-065,
+474,core,10.1158/0008-5472.can-20-4321,34321242,2021,Epstein-Barr Virus-Encoded Circular RNA CircBART2.2 Promotes Immune Escape of Nasopharyngeal Carcinoma by Regulating PD-L1.,analyzed,E-066,
+G10-01,core,10.1084/jem.20131916,24778419,2014,"PD-L1 is a novel direct target of HIF-1α, and its blockade under hypoxia enhanced MDSC-mediated T cell activation.",analyzed,E-067,
+G10-02,core,10.1093/cei/uxaf067,41045065,2025,Post-transarterial chemoembolization hypoxia-induced HIF-1α/WNT/β-catenin signaling promotes hepatocellular carcinoma progression via programed death ligand 1 upregulation.,analyzed,E-072,
+G10-03,core,10.3389/fphar.2022.897747,35721177,2022,Bafetinib Suppresses the Transcription of PD-L1 Through c-Myc in Lung Cancer.,analyzed,E-068,
+G10-04,core,10.1186/s13046-024-03145-1,39135122,2024,LINC00460/miR-186-3p/MYC feedback loop facilitates colorectal cancer immune escape by enhancing CD47 and PD-L1 expressions.,analyzed,E-069,
+G11-05,core,10.1038/s41420-024-02197-8,39366935,2024,CircGSK3β mediates PD-L1 transcription through miR-338-3p/PRMT5/H3K4me3 to promote breast cancer cell immune evasion and tumor progression.,analyzed,E-070,
+G11-07,core,10.2217/epi-2020-0208,33351665,2021,The DNA methylation landscape of PD-1 (PDCD1) and adjacent lncRNA AC131097.3 in head and neck squamous cell carcinoma.,analyzed,E-073,
+G11-08,core,10.1177/2058738419859699,31240979,2019,LncRNA MALAT1 contributes to non-small cell lung cancer progression via modulating miR-200a-3p/programmed death-ligand 1 axis.,analyzed,E-071,

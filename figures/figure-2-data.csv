@@ -1,0 +1,25 @@
+mechanism,gene,highest_level,independent_groups_our_count,sources,note
+DNA methylation,CD274,2,2,E-022;E-032,Forced methylation lowers PD-L1 in some models; many level 1 tissue studies (E-035;E-036;E-048;E-059)
+DNA methylation,PDCD1,1,2,E-012;E-017;E-060;E-073,Opposite directions between tumors
+DNA methylation,CTLA4,1,1,E-015;E-016;E-061,One group; limited level 2 in five lines
+DNA methylation,LAG3,1,1,E-013;E-014,One group; limited level 2 in one line
+DNA methylation,TIGIT,1,2,E-001;E-005;E-006,Limited level 2 in one line (E-001)
+DNA methylation,HAVCR2,3,2,E-037;E-045,T cells ex vivo (E-037); promoter methylation by SUV39H1-DNMT3A with xenograft growth only (E-045)
+DNA methylation,CD276,3,1,E-055,Xenografts of organoids
+Histone marks and chromatin remodelers,CD274,3,10,E-011;E-021;E-024;E-029;E-054;E-056;E-062;E-044;E-031;E-027;E-033,"E-011 and E-029 count as one group (Sun Yat-sen University Cancer Center, shared author Zheng Limin); opposite directions according to enzyme"
+Histone marks and chromatin remodelers,HAVCR2,3,1,E-045,SUV39H1-DNMT3A in cervical cancer cells; xenograft growth only
+Cis-regulatory elements,CD274,2,5,E-004;E-008;E-009;E-010;E-025;E-026;E-056,E-004;E-008;E-009 count as one group (one laboratory and one cell line)
+Cis-regulatory elements,PDCD1LG2,2,2,E-004;E-008;E-009;E-010,E-004;E-008;E-009 count as one group (one laboratory and one cell line)
+Cis-regulatory elements,PDCD1,3,2,E-041;E-057,Human CAR T cells (level 2); mouse viral infection (level 3)
+Transcription factors and signaling,CD274,3,7,E-028;E-063;E-068;E-069;E-067;E-072;E-064,Interferon axis best supported
+Transcription factors and signaling,PDCD1LG2,2,1,E-028,"Reporter in one melanoma line (E-028); hypoxia tested but did not raise PD-L2 (E-067, not counted as a group); no in vivo study of PD-L2 regulation in the corpus"
+Transcription factors and signaling,PDCD1,3,2,E-040;E-042,Prdm1/c-Maf in mouse tumors; type I interferon in melanoma cells
+Transcription factors and signaling,HAVCR2,3,1,E-040;E-047;E-039,Same network of authors (Kuchroo); E-039 shares authors with E-040 and E-047
+Transcription factors and signaling,LAG3,3,1,E-040;E-039,Mouse tumors; E-039 shares authors with E-040
+Transcription factors and signaling,TIGIT,3,1,E-040,Mouse tumors
+Transcription factors and signaling,CD276,3,3,E-046;E-002;E-020,Level 3 only for mTORC1-YY2 (E-046); the other two are level 1-2
+Transcription factors and signaling,VSIR,3,2,E-051;E-052,Limited in vivo evidence
+Non-coding RNAs,CD274,3,6,E-030;E-066;E-065;E-070;E-071;E-069,Level 3 in mice (E-030); LINC00460 in mouse models (E-069); nude mice with human T cells (E-066)
+Non-coding RNAs,CD276,2,3,E-038;E-053;E-058,miR-29; association and reporter assays
+Translation,CD276,3,1,E-050,Contrast; not epigenetic
+Non-coding RNAs,PDCD1,1,1,E-073,Adjacent long non-coding RNA coexpressed with PDCD1; association only
