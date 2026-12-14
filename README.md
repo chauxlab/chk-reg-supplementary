@@ -2,6 +2,8 @@
 
 Supplementary material for a narrative critical review by Alcides Chaux, prepared for submission to Gene Regulation and Signaling (GRS).
 
+Archived version: https://doi.org/10.5281/zenodo.25169921
+
 | Path | Content |
 |---|---|
 | `./` | Supplementary Table S1: search equations, counts, backward citation searching, selection flow and notices |
